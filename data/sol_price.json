@@ -1,7 +1,7 @@
 {
   "description": "SOL/USD daily closing prices",
   "source": "CoinGecko",
-  "last_updated": "2026-12-01T18:10:53.229252+00:00",
+  "last_updated": "2026-12-02T01:30:50.005576+00:00",
   "prices": {
     "2025-10-01": 219.77,
     "2025-10-02": 232.97,
